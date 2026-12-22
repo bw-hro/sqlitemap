@@ -2,6 +2,7 @@
 // SPDX-FileCopyrightText: 2024-present Benno Waldhauer
 // SPDX-License-Identifier: MIT
 
+#include <algorithm>
 #include <iomanip>
 #include <iostream>
 #include <sstream>
