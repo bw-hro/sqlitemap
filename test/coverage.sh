@@ -8,7 +8,7 @@ ${base_dir}/build.sh clean debug without_examples
 
 echo "generate coverage.info:"
 lcov --capture --directory . --output-file "${build_dir}/coverage.info" \
-     --no-external --ignore-errors empty --ignore-errors mismatch \
+     --no-external --exclude '*/test/*' --ignore-errors empty --ignore-errors mismatch \
      --rc geninfo_unexecuted_blocks=1
 
 echo "generate filtered_coverage.info:"
