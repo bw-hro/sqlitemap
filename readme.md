@@ -42,7 +42,7 @@ The library is implemented as a **single-header** file, making integration easy 
 Example of a minimal CMake setup using **FetchContent** to obtain **sqlitemap**
 
 ```cmake
-cmake_minimum_required(VERSION 3.15)
+cmake_minimum_required(VERSION 3.21)
 project(sqlitemap-consumer)
 set(CMAKE_CXX_STANDARD 17)
 
@@ -67,7 +67,7 @@ target_link_libraries(sqlitemap-consumer PRIVATE SQLite::SQLite3)
 Example of a minimal CMake setup using **CPM.cmake** to obtain **sqlitemap**
 
 ```cmake
-cmake_minimum_required(VERSION 3.15)
+cmake_minimum_required(VERSION 3.21)
 project(sqlitemap-consumer)
 set(CMAKE_CXX_STANDARD 17)
 
@@ -121,7 +121,7 @@ CMakeToolchain
 and to *CMakeLists.txt*
  
 ```cmake
-cmake_minimum_required(VERSION 3.15)
+cmake_minimum_required(VERSION 3.21)
 project(sqlitemap-consumer)
 
 find_package(sqlitemap REQUIRED)
